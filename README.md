@@ -52,7 +52,7 @@ Most of my day-job work (Travilo, Trackforce, Deskbird) is private, so my pinned
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**Stalvon**](https://stalvon.com/) | Fast online fashion store with instant filters and a simple checkout | Next.js, TypeScript, Tailwind, Shadcn |
-| [**Arvyn**] (https://arvynshop.vercel.app) | E-commerce SaaS where anyone can open an online store | Next.js, TypeScript, Node.js, Postgress, Express |
+| [**Arvyn**](https://arvynshop.vercel.app) | E-commerce SaaS where anyone can open an online store | Next.js, TypeScript, Node.js, Postgress, Express |
 | [**Nothing Studio**](https://nothing-studio.vercel.app) | Design playground for smooth scroll animations and playful motion | React, GSAP, Framer Motion, Tailwind |
 | [**Contest Corner**](https://contest-corner.web.app/) | MERN app to join contests, submit entries and see live rankings ([client](https://github.com/itsahadul99/contest-corner-client) · [server](https://github.com/itsahadul99/contest-corner-server)) | React, Node.js, Express, MongoDB |
 
